@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
 
+# Entry gate: one self-incriminating bug line, 84 characters, no trailing newline.
 ENTRY = "Photo app keeps tagging me as 'Unknown Man' since I shaved off one eyebrow for a bet"
 
 
